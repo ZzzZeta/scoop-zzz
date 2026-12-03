@@ -1,13 +1,13 @@
 {
-    "version": "3.12.6",
+    "version": "3.13.0",
     "description": "Real-time anime upscaling to 4k in mpv with Real-ESRGAN compact models",
     "homepage": "https://github.com/the-database/mpv-AnimeJaNai",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/the-database/mpv-AnimeJaNai/releases/download/3.12.6/mpv-upscale-2x_animejanai-full-package-3.12.6.7z.001",
-            "hash": "97659cef635a8853b2e8f236a23083ed07ce97ec52ef32df78891efca19fa254",
-            "extract_dir": "mpv-upscale-2x_animejanai-v3.12.6"
+            "url": "https://github.com/the-database/mpv-AnimeJaNai/releases/download/3.13.0/mpv-upscale-2x_animejanai-full-package-3.13.0.7z.001",
+            "hash": "0bb6d838d6800c76972315797fb4527a8cf59985f1325ba0ee1141a0127635be",
+            "extract_dir": "mpv-upscale-2x_animejanai-v3.13.0"
         }
     },
     "shortcuts": [
