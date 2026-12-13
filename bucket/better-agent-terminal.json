@@ -1,12 +1,12 @@
 {
-    "version": "3.2.20",
+    "version": "3.2.21",
     "description": "Multi-workspace terminal aggregator for Codex and other AI coding agents",
     "homepage": "https://github.com/tony1223/better-agent-terminal",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/tony1223/better-agent-terminal/releases/download/v3.2.20/BetterAgentTerminal.Setup.3.2.20.lightweight.exe#/dl.7z",
-            "hash": "2db783b6df105aab5303b05e47013836e887c6305fb3db2e313ca7bf11b89bb1"
+            "url": "https://github.com/tony1223/better-agent-terminal/releases/download/v3.2.21/BetterAgentTerminal.Setup.3.2.21.lightweight.exe#/dl.7z",
+            "hash": "f40d725f5909714371106f57e643445582029628a5f2ea44cebe9212ee1f4c67"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
