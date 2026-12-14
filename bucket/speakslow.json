@@ -1,12 +1,12 @@
 {
-    "version": "1.0.40",
+    "version": "1.0.41",
     "description": "Local Chinese speech-to-text dictation app",
     "homepage": "https://github.com/Jeffrey0117/SpeakSlow",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Jeffrey0117/SpeakSlow/releases/download/v1.0.40/SpeakSlow-Setup.exe#/dl.7z",
-            "hash": "dfe563c9acd60d198ccf2381444fa94fa8a7c7abe73c28a61f0eccfd0dd874e3"
+            "url": "https://github.com/Jeffrey0117/SpeakSlow/releases/download/v1.0.41/SpeakSlow-Setup.exe#/dl.7z",
+            "hash": "7fc97e0113aaa1c5d32e12957a691c74de9b41d0b5a116cd52ea1e87e1587800"
         }
     },
     "pre_install": [
