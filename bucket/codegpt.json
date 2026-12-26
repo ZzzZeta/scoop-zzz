@@ -1,15 +1,15 @@
 {
-    "version": "1.8.0",
+    "version": "1.8.1",
     "description": "A CLI written in Go language that writes git commit messages for you using ChatGPT AI",
     "homepage": "https://github.com/appleboy/CodeGPT",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/appleboy/CodeGPT/releases/download/v1.8.0/CodeGPT-1.8.0-windows-amd64.exe",
-            "hash": "3e941e98666c0bfb484f2760a92bd9d4bda9db36dbcbf870d0901ae0d62b3055",
+            "url": "https://github.com/appleboy/CodeGPT/releases/download/v1.8.1/CodeGPT-1.8.1-windows-amd64.exe",
+            "hash": "3ab03fc0d351418b66a6a8a2a6284555f6bcb8d5665703bab109dc0403f5309b",
             "bin": [
                 [
-                    "CodeGPT-1.8.0-windows-amd64.exe",
+                    "CodeGPT-1.8.1-windows-amd64.exe",
                     "codegpt"
                 ]
             ]
