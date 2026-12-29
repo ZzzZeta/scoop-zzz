@@ -1,12 +1,13 @@
 {
-    "version": "2.14.3",
+    "version": "2.15.0",
     "description": "Add Windows Store and UWP games to Steam",
     "homepage": "https://github.com/BrianLima/UWPHook",
     "license": "MIT",
+    "notes": "If you exported games with UWPHook 2.14 or earlier, re-export them to Steam to keep tracking playtime.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/BrianLima/UWPHook/releases/download/2.14.3/UWPHook.zip",
-            "hash": "0c542cf2b2753b618b96d4050c08db83317826993744678f36a50745b847b1fb"
+            "url": "https://github.com/BrianLima/UWPHook/releases/download/v2.15.0/Portable-UWPHook.zip",
+            "hash": "965842a5df6535ecc599b13e40c11b915e973c5f75900119f19ab7573d6d55c1"
         }
     },
     "shortcuts": [
@@ -15,11 +16,15 @@
             "UWPHook"
         ]
     ],
-    "checkver": "github",
+    "checkver": {
+        "github": "https://api.github.com/repos/BrianLima/UWPHook/releases/latest",
+        "jsonpath": "$.assets[*].browser_download_url",
+        "regex": "/v(?<version>[\\d.]+)/(?<archive>Portable-UWPHook(?:-\\k<version>-Windows-x64)?\\.zip)(?=\"|$)"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/BrianLima/UWPHook/releases/download/$version/UWPHook.zip"
+                "url": "https://github.com/BrianLima/UWPHook/releases/download/v$version/$matchArchive"
             }
         }
     }
