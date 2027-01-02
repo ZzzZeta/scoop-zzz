@@ -1,15 +1,15 @@
 {
-    "version": "4.1.0-beta.11",
+    "version": "4.1.0-beta.12",
     "description": "An unofficial PTT Client",
     "homepage": "https://www.ptt.cc/bbs/EZsoft/M.1546241396.A.D95.html",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://download.ptt-star.com/PTTStar-4.1.0-beta.11.zip",
-            "hash": "867f175384b4e3585f1846842267400768e730d64fbe93ba9d04c9d4ea99cb57"
+            "url": "https://download.ptt-star.com/PTTStar-4.1.0-beta.12.zip",
+            "hash": "388aaf736ae7d8b7d1d152b5a0ed45b69a3c22e107140941f9dad925bd073e74"
         }
     },
-    "extract_dir": "PTTStar-4.1.0-beta.11",
+    "extract_dir": "PTTStar-4.1.0-beta.12",
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\\sPTT.ini\") -and !(Test-Path \"$dir\\sPTT.ini\")) {",
         "    Set-Content -LiteralPath \"$dir\\sPTT.ini\" -Value '[Basic]', 'AutoCheckUpdate=0' -Encoding UTF8 -ErrorAction Stop",
